@@ -1,0 +1,19 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter and editor state
+.ipynb_checkpoints/
+.vscode/
+vscode/
+
+# Generated datasets and model checkpoints
+/data/
+/checkpoints/
+
+# Build artifacts
+/build/
+/dist/
+*.egg-info/
