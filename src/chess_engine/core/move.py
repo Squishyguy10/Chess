@@ -5,5 +5,5 @@ from dataclasses import dataclass
 class Move:
     from_square: tuple[int, int]
     to_square: tuple[int, int]
-    promotion: int | None = None
+    promotion: int | None = None  # Positive piece type, for either color.
 
